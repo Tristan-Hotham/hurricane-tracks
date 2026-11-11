@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Every Storm since 1851: Where Tropical Cyclones Form, Where They Hit, and Whether They Are Getting Stronger"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23858051"
+url: "https://maps.tristanhotham.com/hurricane-tracks/"
+repository-code: "https://github.com/Tristan-Hotham/hurricane-tracks"
+license: CC-BY-4.0
+keywords:
+  - "tropical cyclones"
+  - "hurricanes"
+  - "typhoons"
+  - "IBTrACS"
+  - "landfall"
+  - "Saffir-Simpson scale"
+  - "climate"
+  - "observation bias"
+  - "maps"
+  - "open data"
